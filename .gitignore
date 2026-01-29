@@ -1,0 +1,10 @@
+# Bỏ qua rác của Frontend
+Frontend/node_modules
+Frontend/dist
+Frontend/.env
+
+# Bỏ qua rác của Backend
+Backend/bin
+Backend/obj
+Backend/.vs
+Backend/*.user

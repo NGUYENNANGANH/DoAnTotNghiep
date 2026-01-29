@@ -1,0 +1,6 @@
+@doankick_HostAddress = http://localhost:5110
+
+GET {{doankick_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
